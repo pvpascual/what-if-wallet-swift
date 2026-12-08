@@ -1,0 +1,571 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		2CE83F2E306DF4A00001E0F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CE83F16306DF49D0001E0F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CE83F1D306DF49D0001E0F2;
+			remoteInfo = WhatIfWallet;
+		};
+		2CE83F38306DF4A00001E0F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CE83F16306DF49D0001E0F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CE83F1D306DF49D0001E0F2;
+			remoteInfo = WhatIfWallet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2CE83F1E306DF49D0001E0F2 /* WhatIfWallet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhatIfWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CE83F2D306DF4A00001E0F2 /* WhatIfWalletTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhatIfWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CE83F37306DF4A00001E0F2 /* WhatIfWalletUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhatIfWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2CE83F4C306DF7ED0001E0F2 /* Exceptions for "WhatIfWallet" folder in "WhatIfWallet" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2CE83F1D306DF49D0001E0F2 /* WhatIfWallet */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2CE83F20306DF49D0001E0F2 /* WhatIfWallet */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2CE83F4C306DF7ED0001E0F2 /* Exceptions for "WhatIfWallet" folder in "WhatIfWallet" target */,
+			);
+			path = WhatIfWallet;
+			sourceTree = "<group>";
+		};
+		2CE83F30306DF4A00001E0F2 /* WhatIfWalletTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhatIfWalletTests;
+			sourceTree = "<group>";
+		};
+		2CE83F3A306DF4A00001E0F2 /* WhatIfWalletUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhatIfWalletUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2CE83F1B306DF49D0001E0F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		2CE83F2A306DF4A00001E0F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		2CE83F34306DF4A00001E0F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2CE83F15306DF49D0001E0F2 = {
+			isa = PBXGroup;
+			children = (
+				2CE83F20306DF49D0001E0F2 /* WhatIfWallet */,
+				2CE83F30306DF4A00001E0F2 /* WhatIfWalletTests */,
+				2CE83F3A306DF4A00001E0F2 /* WhatIfWalletUITests */,
+				2CE83F1F306DF49D0001E0F2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2CE83F1F306DF49D0001E0F2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2CE83F1E306DF49D0001E0F2 /* WhatIfWallet.app */,
+				2CE83F2D306DF4A00001E0F2 /* WhatIfWalletTests.xctest */,
+				2CE83F37306DF4A00001E0F2 /* WhatIfWalletUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CE83F1D306DF49D0001E0F2 /* WhatIfWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE83F3F306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWallet" */;
+			buildPhases = (
+				2CE83F1A306DF49D0001E0F2 /* Sources */,
+				2CE83F1B306DF49D0001E0F2 /* Frameworks */,
+				2CE83F1C306DF49D0001E0F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				2CE83F20306DF49D0001E0F2 /* WhatIfWallet */,
+			);
+			name = WhatIfWallet;
+			productName = WhatIfWallet;
+			productReference = 2CE83F1E306DF49D0001E0F2 /* WhatIfWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2CE83F2C306DF4A00001E0F2 /* WhatIfWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE83F42306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWalletTests" */;
+			buildPhases = (
+				2CE83F29306DF4A00001E0F2 /* Sources */,
+				2CE83F2A306DF4A00001E0F2 /* Frameworks */,
+				2CE83F2B306DF4A00001E0F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CE83F2F306DF4A00001E0F2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CE83F30306DF4A00001E0F2 /* WhatIfWalletTests */,
+			);
+			name = WhatIfWalletTests;
+			productName = WhatIfWalletTests;
+			productReference = 2CE83F2D306DF4A00001E0F2 /* WhatIfWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2CE83F36306DF4A00001E0F2 /* WhatIfWalletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE83F45306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWalletUITests" */;
+			buildPhases = (
+				2CE83F33306DF4A00001E0F2 /* Sources */,
+				2CE83F34306DF4A00001E0F2 /* Frameworks */,
+				2CE83F35306DF4A00001E0F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CE83F39306DF4A00001E0F2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CE83F3A306DF4A00001E0F2 /* WhatIfWalletUITests */,
+			);
+			name = WhatIfWalletUITests;
+			productName = WhatIfWalletUITests;
+			productReference = 2CE83F37306DF4A00001E0F2 /* WhatIfWalletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2CE83F16306DF49D0001E0F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					2CE83F1D306DF49D0001E0F2 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					2CE83F2C306DF4A00001E0F2 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 2CE83F1D306DF49D0001E0F2;
+					};
+					2CE83F36306DF4A00001E0F2 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 2CE83F1D306DF49D0001E0F2;
+					};
+				};
+			};
+			buildConfigurationList = 2CE83F19306DF49D0001E0F2 /* Build configuration list for PBXProject "WhatIfWallet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2CE83F15306DF49D0001E0F2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CE83F1F306DF49D0001E0F2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2CE83F1D306DF49D0001E0F2 /* WhatIfWallet */,
+				2CE83F2C306DF4A00001E0F2 /* WhatIfWalletTests */,
+				2CE83F36306DF4A00001E0F2 /* WhatIfWalletUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CE83F1C306DF49D0001E0F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		2CE83F2B306DF4A00001E0F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		2CE83F35306DF4A00001E0F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2CE83F1A306DF49D0001E0F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		2CE83F29306DF4A00001E0F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		2CE83F33306DF4A00001E0F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2CE83F2F306DF4A00001E0F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CE83F1D306DF49D0001E0F2 /* WhatIfWallet */;
+			targetProxy = 2CE83F2E306DF4A00001E0F2 /* PBXContainerItemProxy */;
+		};
+		2CE83F39306DF4A00001E0F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CE83F1D306DF49D0001E0F2 /* WhatIfWallet */;
+			targetProxy = 2CE83F38306DF4A00001E0F2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2CE83F3D306DF4A00001E0F2 /* Debug configuration for PBXProject "WhatIfWallet" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2CE83F3E306DF4A00001E0F2 /* Release configuration for PBXProject "WhatIfWallet" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2CE83F40306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWallet" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhatIfWallet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWallet";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2CE83F41306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWallet" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhatIfWallet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWallet";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2CE83F43306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWalletTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWalletTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WhatIfWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WhatIfWallet";
+			};
+			name = Debug;
+		};
+		2CE83F44306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWalletTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWalletTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WhatIfWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WhatIfWallet";
+			};
+			name = Release;
+		};
+		2CE83F46306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWalletUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWalletUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WhatIfWallet;
+			};
+			name = Debug;
+		};
+		2CE83F47306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWalletUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8VTK42PF7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nurstek.WhatIf-Wallet.WhatIfWalletUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WhatIfWallet;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CE83F19306DF49D0001E0F2 /* Build configuration list for PBXProject "WhatIfWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE83F3D306DF4A00001E0F2 /* Debug configuration for PBXProject "WhatIfWallet" */,
+				2CE83F3E306DF4A00001E0F2 /* Release configuration for PBXProject "WhatIfWallet" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		2CE83F3F306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE83F40306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWallet" */,
+				2CE83F41306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWallet" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		2CE83F42306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWalletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE83F43306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWalletTests" */,
+				2CE83F44306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWalletTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		2CE83F45306DF4A00001E0F2 /* Build configuration list for PBXNativeTarget "WhatIfWalletUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE83F46306DF4A00001E0F2 /* Debug configuration for PBXNativeTarget "WhatIfWalletUITests" */,
+				2CE83F47306DF4A00001E0F2 /* Release configuration for PBXNativeTarget "WhatIfWalletUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2CE83F16306DF49D0001E0F2 /* Project object */;
+	validationLevel = 1;
+}
